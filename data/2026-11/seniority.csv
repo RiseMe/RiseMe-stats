@@ -1,0 +1,7 @@
+seniority,postings,share_pct,remote_pct,us_salary_median_usd,us_salary_p25_usd,us_salary_p75_usd
+Entry,20928,12.3,8.3,56000,44000,80000
+Mid,84265,49.5,12.7,84000,53000,123000
+Senior,14457,8.5,22.9,137000,108000,169000
+Lead / Manager,33267,19.5,11.9,104000,61000,150000
+Principal / Director,13899,8.2,18.9,180000,130000,221000
+VP / Executive,3366,2,22.8,200000,155000,255000

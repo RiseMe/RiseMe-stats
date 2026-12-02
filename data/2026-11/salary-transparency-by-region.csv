@@ -1,0 +1,50 @@
+country,region_code,region,posting_pay_range_law,onsite_or_hybrid_postings,salary_posted_pct,salary_median,salary_currency
+US,WA,Washington,yes,3016,78.3,96000,USD
+US,MN,Minnesota,yes,2376,77.7,70000,USD
+US,CO,Colorado,yes,3379,77.4,88000,USD
+US,HI,Hawaii,yes,353,72.8,65000,USD
+CA,BC,British Columbia,yes,1250,71,89000,CAD
+US,DC,District Of Columbia,yes,1119,70.2,132000,USD
+US,MA,Massachusetts,yes,3948,69.4,105000,USD
+US,CA,California,yes,18024,69.2,123000,USD
+US,NJ,New Jersey,yes,2838,69,85000,USD
+US,VA,Virginia,no,4848,68.8,101000,USD
+US,MD,Maryland,yes,2654,67.8,104000,USD
+US,NY,New York,yes,9263,66.9,106000,USD
+US,IL,Illinois,yes,5532,63.4,84000,USD
+CA,ON,Ontario,yes,4328,62.9,90000,CAD
+US,CT,Connecticut,no,1328,62.6,78000,USD
+US,ME,Maine,no,350,62,67000,USD
+US,OR,Oregon,no,1537,55,75000,USD
+US,RI,Rhode Island,no,340,47.6,79000,USD
+US,DE,Delaware,no,302,46.7,90000,USD
+US,UT,Utah,no,1487,42.8,68000,USD
+US,NM,New Mexico,no,702,41.9,78000,USD
+US,WI,Wisconsin,no,1977,41.8,64000,USD
+US,TN,Tennessee,no,2689,40.6,80000,USD
+US,PA,Pennsylvania,no,3811,40.3,74000,USD
+US,NE,Nebraska,no,565,40.2,68000,USD
+US,AZ,Arizona,no,3265,40.1,75000,USD
+US,OH,Ohio,no,3914,39.7,68000,USD
+US,WV,West Virginia,no,334,39.2,50000,USD
+US,MO,Missouri,no,2222,39.1,61000,USD
+US,GA,Georgia,no,3771,39,85000,USD
+US,AR,Arkansas,no,779,38.6,83000,USD
+US,NV,Nevada,no,1206,38.6,74000,USD
+US,NH,New Hampshire,no,532,38.5,54000,USD
+US,IN,Indiana,no,2316,37.7,53000,USD
+US,TX,Texas,no,12318,37.3,83000,USD
+US,FL,Florida,no,6843,36.7,72000,USD
+US,ID,Idaho,no,572,36,71000,USD
+US,NC,North Carolina,no,3846,35.9,86000,USD
+US,OK,Oklahoma,no,1011,35.6,59000,USD
+US,KS,Kansas,no,1008,34.8,56000,USD
+US,KY,Kentucky,no,1175,34.6,67000,USD
+US,IA,Iowa,no,1029,33.8,63000,USD
+US,AL,Alabama,no,1402,33.2,81000,USD
+US,SC,South Carolina,no,1595,31.1,56000,USD
+CA,AB,Alberta,no,1032,30.3,78000,CAD
+US,LA,Louisiana,no,1079,29.6,58000,USD
+US,MS,Mississippi,no,631,28.1,66000,USD
+US,MI,Michigan,no,3098,26.8,73000,USD
+CA,QC,Quebec,no,1840,16.8,68000,CAD

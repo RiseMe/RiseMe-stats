@@ -1,0 +1,39 @@
+role,postings,remote_pct,hybrid_pct,onsite_pct,us_salary_posted_pct,us_salary_n,us_salary_p25_usd,us_salary_median_usd,us_salary_p75_usd,us_salary_150k_plus_pct,top_metros,panel_mom_pct,riseme_url
+Software,25818,17.7,26.3,56,62.6,12327,113000,148000,190000,48.5,San Francisco Bay Area; Washington D.C.; New York City,-18.1,https://riseme.ai/jobs/software-jobs
+Healthcare,18181,10.9,4.5,84.7,45.8,6965,51000,83000,125000,19.1,New York City; Chicago; Los Angeles,-6.8,https://riseme.ai/jobs/healthcare-jobs
+Product,9421,26.5,30.8,42.7,63.7,4370,135000,175000,214000,65.9,San Francisco Bay Area; New York City; Washington D.C.,-15.3,https://riseme.ai/jobs/product-jobs
+Data,7476,24.3,29.5,46.1,65.6,3663,128000,167000,212000,62.1,San Francisco Bay Area; New York City; Washington D.C.,-18,https://riseme.ai/jobs/data-jobs
+Marketing,6835,29.1,33.8,37.1,61.4,2987,99000,139000,185000,44,New York City; San Francisco Bay Area; Los Angeles,-12.3,https://riseme.ai/jobs/marketing-jobs
+Finance & accounting,6774,15.1,29.6,55.3,58,2873,84000,113000,150000,25.6,New York City; San Francisco Bay Area; Toronto,-12.9,https://riseme.ai/jobs/finance-jobs
+AI & machine learning,6116,24,29.1,46.9,66,3013,141000,180000,220000,70.1,San Francisco Bay Area; New York City; Washington D.C.,-13.4,https://riseme.ai/jobs/ai-jobs
+Software engineer,3807,23.7,29.2,47.1,65.9,1847,135000,175000,213000,66.6,San Francisco Bay Area; New York City; Washington D.C.,-13.2,https://riseme.ai/jobs/software-engineer-jobs
+Design,2848,28.1,33.2,38.7,60.5,1257,120000,161000,201000,57,San Francisco Bay Area; New York City; Toronto,-20.8,https://riseme.ai/jobs/design-jobs
+Project manager,2658,12,22.7,65.3,50,1015,103000,123000,146000,22.4,New York City; San Francisco Bay Area; Washington D.C.,-24,https://riseme.ai/jobs/project-manager-jobs
+Account executive,2377,35.8,29,35.2,63.1,1185,88000,127000,169000,40.8,New York City; San Francisco Bay Area; Chicago,-3.6,https://riseme.ai/jobs/account-executive-jobs
+Product manager,1406,31.2,32.5,36.3,64.6,654,140000,179000,213000,70.6,San Francisco Bay Area; New York City; Boston,-30.7,https://riseme.ai/jobs/product-manager-jobs
+Senior software engineer,1353,31,30.6,38.4,68.6,687,163000,200000,234000,83.6,San Francisco Bay Area; New York City; Seattle,-15.9,https://riseme.ai/jobs/senior-software-engineer-jobs
+Operations manager,1178,12.5,11.6,75.9,63.9,617,61000,95000,130000,14.4,New York City; San Francisco Bay Area; Dallas-Fort Worth,,https://riseme.ai/jobs/operations-manager-jobs
+Solutions architect,1050,40.2,31.2,28.6,60.6,466,133000,165000,203000,61.6,Washington D.C.; New York City; San Francisco Bay Area,-26,https://riseme.ai/jobs/solutions-architect-jobs
+Recruiter,1047,21.7,26.7,51.6,50.5,405,75000,105000,145000,23.7,San Francisco Bay Area; New York City; Dallas-Fort Worth,11.5,https://riseme.ai/jobs/recruiter-jobs
+Registered nurse,915,3.4,3.4,93.2,35.5,260,75000,88000,107000,2.3,Chicago; Los Angeles; Toronto,,https://riseme.ai/jobs/registered-nurse-jobs
+Marketing manager,857,35.3,32.7,31.9,55.7,344,110000,135000,163000,38.1,San Francisco Bay Area; New York City; Toronto,-8.9,https://riseme.ai/jobs/marketing-manager-jobs
+Staff software engineer,785,22.6,31.2,46.2,72.8,448,169000,213000,250000,84.6,San Francisco Bay Area; New York City; Seattle,-9,https://riseme.ai/jobs/staff-software-engineer-jobs
+DevOps engineer,784,26,27,46.9,64.5,349,133000,162000,200000,60.2,San Francisco Bay Area; Washington D.C.; New York City,,https://riseme.ai/jobs/devops-engineer-jobs
+Business analyst,661,18,32.5,49.5,65.4,327,87000,110000,126000,11.3,Washington D.C.; San Francisco Bay Area; Toronto,,https://riseme.ai/jobs/business-analyst-jobs
+Security engineer,652,29.3,26.7,43.9,64.9,315,133000,167000,210000,60.3,San Francisco Bay Area; Washington D.C.; New York City,,https://riseme.ai/jobs/security-engineer-jobs
+Senior product manager,631,36.4,33.5,30,68.6,322,163000,191000,225000,84.8,San Francisco Bay Area; New York City; Seattle,,https://riseme.ai/jobs/senior-product-manager-jobs
+Data engineer,554,30.3,33.6,36.1,60.5,255,121000,145000,175000,44.3,New York City; San Francisco Bay Area; Washington D.C.,,https://riseme.ai/jobs/data-engineer-jobs
+Engineering manager,551,27.1,27.3,45.6,63.3,260,175000,218000,254000,88.1,San Francisco Bay Area; New York City; Boston,,https://riseme.ai/jobs/engineering-manager-jobs
+Financial analyst,514,10.9,32.7,56.4,62.3,239,80000,100000,115000,3.3,Washington D.C.; San Francisco Bay Area; Toronto,,https://riseme.ai/jobs/financial-analyst-jobs
+Data scientist,466,25.3,33.3,41.4,71.1,253,135000,176000,205000,70,San Francisco Bay Area; Washington D.C.; New York City,,https://riseme.ai/jobs/data-scientist-jobs
+Data analyst,455,25.5,30.5,44,63.4,226,89000,117000,144000,22.1,New York City; Washington D.C.; San Francisco Bay Area,,https://riseme.ai/jobs/data-analyst-jobs
+Customer success manager,414,43.2,30,26.8,58.8,169,95000,121000,141000,20.1,New York City; San Francisco Bay Area; Austin,,https://riseme.ai/jobs/customer-success-manager-jobs
+AI engineer,358,29.1,36.1,34.7,64,160,144000,180000,213000,71.9,San Francisco Bay Area; New York City; Washington D.C.,,https://riseme.ai/jobs/ai-engineer-jobs
+Technical program manager,329,18,26.5,55.5,68.8,166,163000,190000,223000,86.1,San Francisco Bay Area; Seattle; New York City,,https://riseme.ai/jobs/technical-program-manager-jobs
+Product designer,307,34.3,39.9,25.8,58.7,127,133000,173000,196000,67.7,San Francisco Bay Area; New York City; Toronto,,https://riseme.ai/jobs/product-designer-jobs
+Full stack engineer,288,22.6,29.2,48.3,69,134,135000,172000,202000,63.4,Washington D.C.; New York City; Toronto,,https://riseme.ai/jobs/full-stack-engineer-jobs
+Machine learning engineer,266,30.3,28,41.7,70.7,153,163000,214000,248000,82.4,San Francisco Bay Area; New York City; Boston,,https://riseme.ai/jobs/machine-learning-engineer-jobs
+QA engineer,259,22.8,25.5,51.7,59.6,106,101000,119000,147000,24.5,San Francisco Bay Area; Dallas-Fort Worth; Toronto,,https://riseme.ai/jobs/qa-engineer-jobs
+HR business partner,249,8,28.9,63.1,55.5,95,103000,130000,154000,,New York City; San Francisco Bay Area; Atlanta,,https://riseme.ai/jobs/hr-business-partner-jobs
+Senior data engineer,169,34.3,36.7,29,63.8,83,137000,160000,190000,,Austin; New York City; San Francisco Bay Area,,https://riseme.ai/jobs/senior-data-engineer-jobs
+Senior data scientist,154,36.4,37,26.6,76.1,90,155000,179000,210000,,San Francisco Bay Area; New York City; Chicago,,https://riseme.ai/jobs/senior-data-scientist-jobs

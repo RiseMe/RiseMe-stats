@@ -8,7 +8,20 @@ Published by [RiseMe](https://riseme.ai), an AI job-matching platform that track
 
 | Latest report | Postings analysed | Employers | Last updated |
 |---|---|---|---|
-| [October 2026](data/2026-10/) | 175,838 | 24,926 | 2026-11-01 |
+| [November 2026](data/2026-11/) | 170,182 | 24,758 | 2026-12-02 |
+
+---
+
+## November 2026 at a glance
+
+- **170,182 new job postings** from **24,758 employers**: 153,724 in the US, 11,174 in Canada and 5,284 remote roles that state no country.
+- **13.6% remote, 15.9% hybrid, 70.5% on-site.** Remote work is concentrated in a few roles. 36.4% of senior data scientist postings are remote versus 3.4% of registered nurse postings.
+- **53.3% of US postings state a salary.** The median posted US salary is **$96,000** (middle half: $58k–$150k), and 24.9% of postings with a salary pay $150k or more.
+- **Pay-transparency laws work.** In jurisdictions that require a pay range in the job ad, **69.1%** of postings include one, versus **39.7%** everywhere else.
+- **AI and machine learning roles are 3.6% of all postings** (6,116) and pay a median of **$180,000**.
+- **Hiring fell month over month.** Among 1,480 employers tracked continuously since August, new postings per weekday fell **13.4%** from October. **837 employers posted less and 591 posted more.** Engineering fell 16.7%, product 21.7%, and AI/ML roles 13.4%.
+
+The write-up is on the [RiseMe blog](https://riseme.ai/blog/november-2026-job-market).
 
 ---
 

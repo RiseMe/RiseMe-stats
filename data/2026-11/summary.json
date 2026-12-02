@@ -1,0 +1,51 @@
+{
+  "month": "2026-11",
+  "generated_at": "2026-12-02T18:04:05.510Z",
+  "publisher": "RiseMe (https://riseme.ai)",
+  "license": "CC BY 4.0",
+  "scope": "New job postings published in the month by employers in the United States and Canada (plus remote roles open to them). Staffing agencies and job aggregators excluded.",
+  "postings": 170182,
+  "postings_us": 153724,
+  "postings_canada": 11174,
+  "postings_remote_unlocated": 5284,
+  "employers": 24758,
+  "work_arrangement_pct": {
+    "remote": 13.6,
+    "hybrid": 15.9,
+    "onsite": 70.5
+  },
+  "employment_type_pct": {
+    "full-time": 89.3,
+    "part-time": 7.2,
+    "contract": 1.7,
+    "internship": 1.4,
+    "temporary": 0.4
+  },
+  "us_salary_posted_pct": 53.3,
+  "us_salary_median_usd": 96000,
+  "us_salary_p25_usd": 58000,
+  "us_salary_p75_usd": 150000,
+  "us_salary_150k_plus_pct": 24.9,
+  "salary_posted_pct_pay_law_regions": 69.1,
+  "salary_posted_pct_other_regions": 39.7,
+  "canada_salary_posted_pct": 49,
+  "canada_salary_median_cad": 90000,
+  "ai_ml_postings": 6116,
+  "ai_ml_share_pct": 3.6,
+  "people_management_pct": 25.5,
+  "trend_panel": {
+    "definition": "Employers whose Greenhouse or Lever board we polled in real time from the first half of 2026-08 and were still polling on 2026-11-27. Change in new postings per weekday, 2026-10 → 2026-11.",
+    "companies": 1480,
+    "candidate_boards": 2000,
+    "mom_postings_pct": -13.4,
+    "employers_posting_more": 591,
+    "employers_posting_less": 837,
+    "mom_ai_ml_pct": -13.4
+  },
+  "exclusions": {
+    "raw_rows": 182584,
+    "agency_aggregator_or_outside_us_ca": 1753,
+    "reposts_of_older_jobs": 2114,
+    "duplicates": 8535
+  }
+}

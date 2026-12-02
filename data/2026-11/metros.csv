@@ -1,0 +1,21 @@
+metro,onsite_or_hybrid_postings,hybrid_pct,salary_posted_pct,salary_currency,salary_n,salary_median,salary_p25,salary_p75,top_role_families,riseme_url
+San Francisco Bay Area,8568,29.6,64.2,USD,4707,165000,103000,219000,Engineering; Operations; Sales,https://riseme.ai/jobs/in/sf-bay-area
+New York City,8035,30.5,65,USD,4368,115000,74000,170000,Operations; Sales; Engineering,https://riseme.ai/jobs/in/nyc
+Los Angeles,5311,17.4,72.6,USD,3213,107000,64000,155000,Engineering; Operations; Sales,https://riseme.ai/jobs/in/la
+Washington D.C.,4775,23.8,69.1,USD,2704,126000,84000,170000,Engineering; Operations; Sales,https://riseme.ai/jobs/in/dc
+Dallas-Fort Worth,4310,18.5,41.4,USD,1549,96000,61000,144000,Operations; Engineering; Sales,https://riseme.ai/jobs/in/dallas
+Chicago,3686,28.8,64.2,USD,2012,94000,62000,136000,Operations; Healthcare; Sales,https://riseme.ai/jobs/in/chicago
+Boston,3385,28.3,71.8,USD,2182,118000,76000,165000,Engineering; Operations; Sales,https://riseme.ai/jobs/in/boston
+Toronto,3040,41.2,61,CAD,1387,95000,68000,125000,Engineering; Operations; Sales,https://riseme.ai/jobs/in/toronto
+Denver,2850,22.7,78.8,USD,1952,96000,60000,141000,Engineering; Operations; Sales,https://riseme.ai/jobs/in/denver
+Austin,2838,18.5,41.8,USD,977,98000,55000,150000,Operations; Engineering; Sales,https://riseme.ai/jobs/in/austin
+Phoenix,2544,14.9,37.1,USD,782,72000,49000,112000,Operations; Healthcare; Sales,https://riseme.ai/jobs/in/phoenix
+Atlanta,2496,22,42.1,USD,904,93000,60000,140000,Operations; Engineering; Sales,https://riseme.ai/jobs/in/atlanta
+Seattle,2247,21.3,78.8,USD,1468,108000,63000,167000,Engineering; Operations; Sales,https://riseme.ai/jobs/in/seattle
+Miami,1632,11.8,31.3,USD,400,66000,45000,116000,Operations; Sales; Healthcare,https://riseme.ai/jobs/in/miami
+Minneapolis-St. Paul,1525,27.8,79.8,USD,1017,82000,52000,121000,Operations; Engineering; Sales,https://riseme.ai/jobs/in/minneapolis
+San Diego,1314,19.4,76.4,USD,828,103000,64000,151000,Operations; Engineering; Sales,https://riseme.ai/jobs/in/san-diego
+Montreal,1261,45.4,16,CAD,161,78000,52000,108000,Engineering; Sales; Operations,https://riseme.ai/jobs/in/montreal
+Raleigh-Durham (Research Triangle),1136,22.8,34.4,USD,343,103000,64000,150000,Operations; Engineering; Sales,https://riseme.ai/jobs/in/raleigh-durham
+Portland,842,17.3,57.4,USD,390,85000,55000,127000,Operations; Engineering; Healthcare,https://riseme.ai/jobs/in/portland
+Vancouver,817,35.1,70.3,CAD,390,95000,70000,130000,Engineering; Operations; Sales,https://riseme.ai/jobs/in/vancouver
